@@ -40,7 +40,7 @@ export const projects = [
     demo: null,
     image: "/Wallsync.png",
     featured: true,
-    category: "Aplications",
+    category: "Applications",
   },
 
    {
