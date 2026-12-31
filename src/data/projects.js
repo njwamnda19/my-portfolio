@@ -9,7 +9,7 @@ export const projects = [
     technologies: ["React", "Tailwind CSS", "Node.js", "MySQL"],
     github: "https://github.com/WijdanAfifi/RPL-KostLife",
     demo: "",
-    image: null,
+    image: "/Frame 1.png",
     featured: true,
     status: "Ongoing",
     category: "Web App",
