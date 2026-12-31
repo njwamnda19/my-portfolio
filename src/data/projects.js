@@ -43,8 +43,23 @@ export const projects = [
     category: "Aplications",
   },
 
-  {
+   {
     id: 4,
+    title: "RiseFit",
+    description:
+      "Android native fitness recommendation app featuring a Forward Chaining knowledge-based engine and real-time AI pose detection for squat jump tracking.",
+    longDescription:
+      "RiseFit is an Android native fitness and health recommendation application built with Kotlin, Jetpack Compose, and MVVM architecture. It leverages a rule-based Knowledge-Based System using Forward Chaining (rules R1–R11) to generate personalized workout and meal recommendations based on user profiles, BMI calculations, and weight goals stored locally in Room Database. Additionally, it integrates CameraX and Google ML Kit Pose Detection to accurately count squat jump repetitions in real time using knee-angle thresholds and debounce logic, helping users track their progress effectively.",
+    technologies: ["Kotlin", "Jetpack Compose", "Room Database", "CameraX", "ML Kit"],
+    github: "https://github.com/WijdanAfifi/SBP-RiseFit.git",
+    demo: null,
+    image: "/RiseFit.png",
+    featured: true,
+    category: "Applications",
+  },
+
+  {
+    id: 5,
     title: "Smart payment dashboard: Integrasi invoice, receipt & reminder",
     description:
       "Mini project by Najwa & Nabila about how to centralized payment management system that streamlines invoicing, receipt generation, payment reminders, and real-time status monitoring, reducing manual errors and improving transaction efficiency.",
