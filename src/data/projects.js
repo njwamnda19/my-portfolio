@@ -53,7 +53,7 @@ export const projects = [
     technologies: ["Kotlin", "Jetpack Compose", "Room Database", "CameraX", "ML Kit"],
     github: "https://github.com/WijdanAfifi/SBP-RiseFit.git",
     demo: null,
-    image: "/RiseFit.png",
+    image: "/Logo .png",
     featured: true,
     category: "Applications",
   },
